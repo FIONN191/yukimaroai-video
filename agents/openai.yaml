@@ -1,0 +1,6 @@
+interface:
+  display_name: "Yukimaro 视频制作"
+  short_description: "为 Yukimaro 制作动漫真人片场视频，涵盖实时选题、选角、素材与发布包装"
+  default_prompt: "使用 $yukimaroai-video，按 Yukimaro 账号既定流程完成我本次需要的视频制作阶段。"
+policy:
+  allow_implicit_invocation: true

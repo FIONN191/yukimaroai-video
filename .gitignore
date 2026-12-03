@@ -1,0 +1,6 @@
+.DS_Store
+.sync-origin
+.env
+.env.*
+__pycache__/
+*.pyc
