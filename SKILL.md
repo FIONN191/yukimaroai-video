@@ -13,7 +13,7 @@ description: 为 Yukimaro / yukimaroai / yukimaro_ai 账号制作日本明星出
 - 完整项目默认至少五位角色、五段视频，同一位探班者依次遇见演员并合影。
 - **每段视频固定 6 秒。** 提示词明确总时长，提交生成时设置 6 秒，交付前逐段核对实际时长。五段直接拼接共 30 秒。
 - **每段必须有两个镜头：外部视角拍走近、举手机，然后硬切到手机前置摄像头视角拍两人自拍。第二镜头必须是真正的自拍视角。**
-- 默认中文沟通，输出可直接复制的提示词；Yukimaro 面向日本观众，发布文案默认用自然日语。每条 Instagram、TikTok caption 和 YouTube Shorts 简介均须独立一行写 `Fotorアプリで制作しました。`，放在正文之后、hashtags 之前。
+- 默认中文沟通，输出可直接复制的提示词；Yukimaro 面向日本观众，发布文案默认用自然日语。Instagram、TikTok 的 caption 在正文与话题之间独立一行写 `Fotorアプリで制作しました。`。YouTube Shorts 将这句署名独立放在简介正文后，标题只写标题和 #话题。
 
 ## 识别阶段并继续
 
@@ -48,7 +48,7 @@ description: 为 Yukimaro / yukimaroai / yukimaro_ai 账号制作日本明星出
 - **CapCut 剪辑默认应用 `capcut-editing-automation` skill，通过命令行和工程文件操作，不使用 Computer Use。** 用户给过参考成片时，先核对实际 Canvas Blur、前景比例与字幕格式；参考和最新要求覆盖通用默认。
 - **封面严格按指定原版海报真人化。** 9:16、3:4 都要实际传入同一母版，逐人保留角色、人数、姿势、视线、相对大小、遮挡和构图。直接复用同语言同版本的原版 Logo，保留原落位。视频流量顺序只用于视频，不可据此替换海报人物。不得擅加标题或钩子。见 [封面制作](references/covers.md)。
 - Instagram 与 TikTok 分开提供文案；每组默认恰好五个 tags，包含精确小写 `#fotor`。数量可按最新明确要求调整，除非用户取消，否则保留 `#fotor`。
-- **YouTube 发布内容必备：** 完整制作或发布文案阶段，除 Instagram / TikTok 外，必须提供 YouTube 标题、带 `#` 的 hashtags，以及单独一份可直接复制粘贴到 YouTube Studio「标签」栏的逗号分隔 tags。标题和两类标签分别用独立纯文本代码块交付；具体格式见 [剪辑与发布](references/edit-and-publish.md)。单独制作图片等其他阶段不强制补写发布内容。
+- **YouTube Shorts 的 Caption / Title**（手机「Caption your Short」）只给一行可直接粘贴的 `标题 #话题1 #话题2 #话题3 #话题4 #fotor`。标题、标点、空格、所有 `#` 和话题文字合计 **不超过 100 字**。聊天用一个纯文本代码块，`gallery.html` 用一个复制按钮，发布稿和素材包保留同一行，禁止拆开交付或另列 hashtags。超长先精简再校验。完整制作或发布文案阶段另将简介和 Studio 关键词存入项目，手机标题无需拼接。详见[剪辑与发布](references/edit-and-publish.md)。单独制作图片等阶段无需补写文案。
 - **YouTube Studio tags** 必须是单行纯文本，用英文逗号分隔，不带 `#`。去除首尾空白后，每项至少 2 个可见字符。单字艺名须与团名或其他准确限定词合并，例如 `&TEAM K`。无法补全时移除该项。禁止空项和单字符标签。
 - 保留原素材并另存版本；只改指定部分。不能把生成预览、下载进度、导出界面当作最终交付。
 
@@ -64,6 +64,6 @@ description: 为 Yukimaro / yukimaroai / yukimaro_ai 账号制作日本明星出
 
 ## 交付检查
 
-交付 YouTube Studio tags 前，按[发布检查](references/edit-and-publish.md#studio-tags-检查)运行 [标签校验脚本](scripts/check_studio_tags.py)。校验失败时先修正再交付，确保聊天、文案、网页复制结果和素材包中的标签一致。
+交付 Shorts 前用[标题校验脚本](scripts/check_shorts_title.py)检查合并后的整行。提供 Studio tags 时另用[标签校验脚本](scripts/check_studio_tags.py)。按[发布检查](references/edit-and-publish.md#shorts-标题检查)修正后，核对聊天、文案、网页复制结果和素材包内容一致。
 
 本次要求的文件真实存在且可打开，尺寸、时长、数量正确；目视核对脸、衣服、配饰、场景、文字、两镜头衔接，视频检查音画同步。人物和场景独立完成不等于已合成视频。给实际文件链接或复制即用的提示词，说明真实未完成项；单阶段完成即可。
