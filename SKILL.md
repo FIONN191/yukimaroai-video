@@ -1,6 +1,6 @@
 ---
 name: yukimaroai-video
-description: 为 Yukimaro / yukimaroai / yukimaro_ai 账号制作日本明星出演动漫角色的 AI 真人片场短视频。用于该账号的 Ins/TT 实时热度选题、选角、Pinterest/Cosplay 参考、换脸、角色设定图、写实片场、五段 @image1 @image2 @image3 视频提示词、角色与明星字幕、封面、BGM、标题 tags 和发布时间；在已明确的 Yukimaro 项目中也适用于“继续生成”“给我提示词”等跟进。支持完整制作及单个阶段，不用于无关账号或普通修图。
+description: 为 Yukimaro / yukimaroai / yukimaro_ai 账号制作日本明星出演动漫角色的 AI 真人片场短视频。用于该账号的 Ins/TT 实时热度选题、选角、Pinterest/Cosplay 参考、换脸、角色设定图、写实片场、五段 @image1 @image2 @image3 视频提示词、CutKit 一键换名名单、角色与明星字幕、封面、BGM、标题 tags 和发布时间；在已明确的 Yukimaro 项目中也适用于“继续生成”“给我提示词”等跟进。支持完整制作及单个阶段，不用于无关账号或普通修图。
 ---
 
 # Yukimaro 视频制作
@@ -25,7 +25,9 @@ description: 为 Yukimaro / yukimaroai / yukimaro_ai 账号制作日本明星出
 | 搜图、换脸、character sheet、场景图 | [资产制作](references/assets.md) | 经检查的参考、人物或场景图 |
 | 五段视频提示词 | [视频提示词](references/video-prompts.md) | 五段独立、完整、可复制的双镜头提示词 |
 | Ins/TikTok 封面、高点击率且高级感、9:16 / 3:4 | [封面制作](references/covers.md) | 分别构图、检查后的双比例封面 |
-| 名字字幕、CapCut、BGM、标题、时间、成片 | [剪辑与发布](references/edit-and-publish.md) | 对应的可用结果 |
+| CutKit 名单、一键换名、名字字幕、CapCut、BGM、标题、时间、成片 | [剪辑与发布](references/edit-and-publish.md) | 对应的可用结果 |
+
+**每期必交 CutKit 一键换名名单。** 角色与演员确定后，从首次素材或提示词交付起，每次交付都在聊天中用一个纯文本代码块给出整份名单，并附项目根目录 `CutKit_角色与演员.txt` 的实际下载链接。按视频出场顺序每段一行 `日文角色名 × 演员名`，默认五行，实际几段就给几行。同步到项目页的一键复制、TXT 下载和素材包。换人或调序时同步更新。单独索要名单时直接给名单和 TXT。详见 [CutKit 名单格式与验收](references/edit-and-publish.md#cutkit-一键换名名单)。
 
 **每个 Yukimaro 项目都必须交付一个本地 `gallery.html`。** 首次交付时在项目根目录创建页面，后续跟进更新同一个文件。按出场顺序直接展示已有的角色与演员、人物图、场景图、上传映射和可复制视频提示词，并展示已有封面、选定的 BGM（IG Reels 与 TikTok 使用量、可用性与核查日期，附本地 MP3 试听和下载）、各平台标题和 tags。每次交付 HTML 都要附上 BGM，包括仅交付静态素材或提示词的首版。首屏提供 BGM 入口，正文嵌入可离线播放的音频和下载链接。只沿用符合本作选曲要求的曲目，未定曲时提供标明状态的试听候选。缺少可用音频时说明原因和缺项。其他栏目只填已完成的内容。用相对路径读取本地素材，检查离线打开、图片显示和链接有效。制作 ZIP 时收录该页面，最终回复给出可点击的 HTML 路径。
 
