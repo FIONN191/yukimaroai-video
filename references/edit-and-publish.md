@@ -69,9 +69,16 @@ Yukimaro 面向日本观众，默认用自然日语，标明非官方 AI 创意�
 
 ## 时间与发布
 
-- 从首版起，在 `gallery.html` 的 Instagram Reels、TikTok 文案卡内分别显示「建议发布时间」、24 小时制首选时刻和时段，统一标「东京时间 JST（UTC+9）」。指定日期时按 `Asia/Tokyo` 核对日期、星期和时刻是否已过。常规建议不绑定制作日，其他时区按需另列。
-- 两平台独立判断。优先参考 Instagram Insights、TikTok Studio 各自的主要受众地区、对应星期活跃时间和近期同类短片表现。先核实报表时区再换算。IP 所在地不能证明观众分布或活跃高峰。
-- 缺少某平台数据时，面向日本受众可先试 **IG Reels 20:30（20:00–21:00）**、**TikTok 21:30（21:00–22:00）**。标明「建议测试，账号最佳时段未验证」。参考[日本 Reels 互动分析](https://virev.ai/ja/blog/best-time-to-post-on-instagram-and-tiktok)和[TikTok 观看时段调查](https://utakata.co.jp/media/tiktok-post-time/)，具体分钟是测试选择。可按平台比较同类视频发布后 24 / 72 小时的播放与互动，再更新建议。
+- 从首版起，在 `gallery.html` 的 Instagram Reels、TikTok 文案卡和 YouTube Shorts 标题卡内分别显示首选发布时间和建议时段。页面、发布说明和聊天统一使用东京时间 JST（UTC+9），按 `Asia/Tokyo` 换算后用 12 小时制，每个时刻及区间两端都带大写 AM / PM。午夜为 12:00 AM，正午为 12:00 PM。指定日期时核对东京日期、星期和时刻是否已过，跨日时注明次日。常规建议不绑定制作日。
+- 三个平台独立判断。优先参考 Instagram Insights、TikTok Studio 和 YouTube Studio「观众」中各自的主要受众地区、对应星期活跃时间和近期同类短片表现。先核实报表时区再换算。IP 所在地不能证明观众分布或活跃高峰。
+- 缺少某平台数据时，面向日本观众可采用下列起点，标明「建议测试，账号最佳时段未验证」。具体时刻是测试选择，可按平台比较同类视频发布后 24 / 72 小时的播放与互动，再更新建议。
+
+| 平台 | 首选（东京时间） | 建议时段（JST） | 参考 |
+|---|---|---|---|
+| Instagram Reels | 8:30 PM | 8:00 PM – 9:00 PM | [日本 Reels 互动分析](https://virev.ai/ja/blog/best-time-to-post-on-instagram-and-tiktok) |
+| TikTok | 9:30 PM | 9:00 PM – 10:00 PM | [TikTok 观看时段调查](https://utakata.co.jp/media/tiktok-post-time/) |
+| YouTube Shorts | 7:00 PM | 7:00 PM – 8:00 PM | [Buffer 跨地区 Shorts 分析](https://buffer.com/resources/best-time-to-post-on-youtube/) 和 [YouTube 官方说明](https://support.google.com/youtube/answer/16533387?hl=ja) |
+
 - 时间、说明和来源放在复制目标外。更新现有项目时同步生成脚本、随身版、含时间的发布稿与素材包（如有）。检查手机端时间与平台对应，实际复制内容和 `publish/` 中的纯文案一致。
 
 文案和时间建议不等于授权发帖。只在用户明确要求时发布或定时；未要求不要联系别人或创建自动化。
